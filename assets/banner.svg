@@ -51,7 +51,7 @@
     <text x="77" y="428" font-size="15" textLength="600">DEEP LEARNING  //  COMPUTER VISION  //  ORBITAL MECHANICS  //  AUTONOMOUS GNC</text>
     <text x="77" y="464" font-size="15">CALLSIGN: THEAELTRA  ·  REPOS: 8  ·  LATEST: LACE-CODE</text>
     <circle class="live" cx="82" cy="495" r="4" fill="#7dd3fc"/>
-    <text x="96" y="500" font-size="15">ISS: 3.8°S 98.1°W  ·  SYNC: 29 DEC 15:30 UTC</text>
+    <text x="96" y="500" font-size="15">ISS: 0.0°S 105.9°W  ·  7.67 KM/S  ·  SYNC: 29 DEC 16:01 UTC</text>
 
     <g fill="none" stroke="#2b3a4e">
       <path d="M81 574H260M81 596H260M81 618H260M81 640H260M103 558V668M126 558V668M148 558V668M171 558V668M193 558V668M216 558V668M238 558V668"/>
