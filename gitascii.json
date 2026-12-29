@@ -1,0 +1,53 @@
+{
+  "username": "theaeltra",
+  "widgets": [
+    {
+      "instanceId": "widget_b0065450-484e-49b3-ac80-cb3db4dbf9e3",
+      "widgetId": "controlplane-constellation",
+      "name": "Controlplane-constellation Widget",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 800,
+        "height": 330
+      },
+      "config": {
+        "layoutType": "hero",
+        "accentColor": "#00A7D1",
+        "hideBorder": true,
+        "hideDecorations": false,
+        "showTitle": false,
+        "customTitle": "",
+        "showGrid": false,
+        "animationSpeed": 1,
+        "selectedRepos": [
+          "Lace-Code",
+          "Lace-Keyboard",
+          "Zetilace-Gallery"
+        ]
+      },
+      "locked": true,
+      "visible": true,
+      "zIndex": 1
+    }
+  ],
+  "globalStyles": {
+    "backgroundColor": "#0d0d14",
+    "textColor": "#e6e1f5",
+    "accentColor": "#a78bfa",
+    "borderColor": "#231f38",
+    "fontFamily": "'JetBrains Mono', monospace",
+    "borderRadius": 0,
+    "padding": 24,
+    "themeMode": "dark",
+    "templateStyle": "mission-control"
+  },
+  "templateId": "mission-control",
+  "profileSlug": "default",
+  "metadata": {
+    "revision": "rev_1798579692749_u62bv",
+    "updatedAt": "2026-12-29T21:28:15.451Z"
+  }
+}
